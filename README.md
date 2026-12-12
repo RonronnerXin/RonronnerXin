@@ -1,7 +1,9 @@
 ## Hi there 👋
-- 🔭 I’m currently studying in ShanDong University
-- 🌱 I’m currently learning Machine Learning, Deep Learning, Flask, LLM, algorithm and so on.
+- 🔭 I’m currently studying in Xi'an Jiaotong University
+- 🔍 My research focuses on graph anomaly detection.
+- 🌱 I’m currently learning agent, RAG, LLM and so on.
 - 🤔 I’m looking for help with all fields of computer science!
+- 💼 I’m currently looking for an off-cycle internship in algorithm development.
 
   You can know more about me in [my blog](https://ronronnerxin.github.io/).
 
